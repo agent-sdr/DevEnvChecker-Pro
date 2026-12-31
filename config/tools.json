@@ -1,0 +1,3420 @@
+{
+  "version": "4.0.0",
+  "presets": [
+    {
+      "id": "frontend",
+      "name": "پکیج فرانت‌اند و وب مدرن",
+      "name_en": "Modern Frontend & Web",
+      "subtitle": "Node.js, Git, VS Code, TypeScript, Vite, Tailwind, pnpm, ESLint, Prettier + Ext",
+      "items": [
+        "nodejs",
+        "git",
+        "vscode",
+        "pnpm",
+        "typescript",
+        "vite",
+        "tailwindcss",
+        "eslint",
+        "prettier",
+        "ext_eslint",
+        "ext_prettier",
+        "ext_tailwind",
+        "ext_liveserver",
+        "ext_icons"
+      ]
+    },
+    {
+      "id": "fullstack_js",
+      "name": "پکیج فول‌استک JavaScript / TypeScript",
+      "name_en": "Full-Stack JS/TS (Next + Nest + Prisma)",
+      "subtitle": "Node.js, Bun, TypeScript, Next.js, NestJS, Prisma, Nodemon, PM2, PostgreSQL, Bruno",
+      "items": [
+        "nodejs",
+        "bun",
+        "git",
+        "vscode",
+        "pnpm",
+        "typescript",
+        "nextjs_cli",
+        "nestjs_cli",
+        "prisma",
+        "tsx",
+        "nodemon",
+        "pm2",
+        "postgresql",
+        "bruno"
+      ]
+    },
+    {
+      "id": "python_web",
+      "name": "پکیج وب، API و ربات پایتون",
+      "name_en": "Python Web, API & Telegram Bots",
+      "subtitle": "Python, uv, Django, DRF, Flask, FastAPI, Requests, HTTPX, SQLAlchemy, Aiogram, Ruff",
+      "items": [
+        "python",
+        "uv",
+        "git",
+        "vscode",
+        "py_django",
+        "py_drf",
+        "py_flask",
+        "py_fastapi",
+        "py_pydantic",
+        "py_requests",
+        "py_httpx",
+        "py_sqlalchemy",
+        "py_tgbot",
+        "py_aiogram",
+        "py_dotenv",
+        "py_ruff",
+        "py_pytest",
+        "ext_python",
+        "ext_pylance"
+      ]
+    },
+    {
+      "id": "ai_data",
+      "name": "پکیج هوش مصنوعی، LLM و بینایی ماشین",
+      "name_en": "AI, Data Science, LLM & Computer Vision",
+      "subtitle": "Python, NumPy, Pandas, Polars, Matplotlib, Scikit-Learn, PyTorch, OpenCV, MediaPipe, LangChain, Gemini",
+      "items": [
+        "python",
+        "git",
+        "vscode",
+        "py_numpy",
+        "py_pandas",
+        "py_polars",
+        "py_matplotlib",
+        "py_seaborn",
+        "py_sklearn",
+        "py_torch",
+        "py_opencv",
+        "py_mediapipe",
+        "py_pillow",
+        "py_langchain",
+        "py_openai",
+        "py_genai",
+        "py_jupyter",
+        "py_streamlit",
+        "ext_python",
+        "ext_jupyter"
+      ]
+    },
+    {
+      "id": "python_desktop",
+      "name": "پکیج ساخت نرم‌افزار دسکتاپ و اتوماسیون پایتون",
+      "name_en": "Python Desktop GUI & Automation",
+      "subtitle": "Python, CustomTkinter, PyQt6, Flet, PyInstaller, PyAutoGUI, pynput, psutil, Rich",
+      "items": [
+        "python",
+        "git",
+        "vscode",
+        "py_customtkinter",
+        "py_pyqt6",
+        "py_flet",
+        "py_pyinstaller",
+        "py_pyautogui",
+        "py_pynput",
+        "py_psutil",
+        "py_watchdog",
+        "py_rich",
+        "py_loguru"
+      ]
+    },
+    {
+      "id": "python_scraping",
+      "name": "پکیج وب اسکرپینگ و خزش داده",
+      "name_en": "Web Scraping & Browser Automation",
+      "subtitle": "Python, Requests, HTTPX, BeautifulSoup4, lxml, Scrapy, Selenium, Playwright, Pandas, OpenPyXL",
+      "items": [
+        "python",
+        "py_requests",
+        "py_httpx",
+        "py_bs4",
+        "py_lxml",
+        "py_scrapy",
+        "py_selenium",
+        "py_playwright",
+        "py_pandas",
+        "py_openpyxl",
+        "py_tqdm"
+      ]
+    },
+    {
+      "id": "php_laravel",
+      "name": "پکیج PHP، لاراول و MySQL",
+      "name_en": "PHP, Laravel & MySQL Stack",
+      "subtitle": "PHP 8.3, Composer, Laravel, XAMPP, MySQL, HeidiSQL, FileZilla, Ngrok, VS Code PHP",
+      "items": [
+        "php",
+        "composer",
+        "laravel",
+        "xampp",
+        "mysql",
+        "heidisql",
+        "filezilla",
+        "ngrok",
+        "git",
+        "vscode",
+        "ext_php"
+      ]
+    },
+    {
+      "id": "devops_cloud",
+      "name": "پکیج دواپس، کانتینر و کلود",
+      "name_en": "DevOps, Containers & Cloud",
+      "subtitle": "Git, WSL, PowerShell 7, Docker, kubectl, Helm, Terraform, DBeaver, Bruno, Ngrok, jq",
+      "items": [
+        "git",
+        "gh",
+        "wsl",
+        "pwsh7",
+        "wt",
+        "docker",
+        "kubectl",
+        "helm",
+        "terraform",
+        "dbeaver",
+        "bruno",
+        "ngrok",
+        "jq",
+        "ext_docker",
+        "ext_gitlens"
+      ]
+    },
+    {
+      "id": "mobile",
+      "name": "پکیج اپلیکیشن موبایل (Flutter + RN)",
+      "name_en": "Mobile Development (Flutter & React Native)",
+      "subtitle": "Flutter, Dart, Java JDK 21, Android Studio, Node.js, Expo CLI, Git, VS Code Flutter",
+      "items": [
+        "flutter",
+        "dart",
+        "java",
+        "androidstudio",
+        "nodejs",
+        "expo_cli",
+        "git",
+        "vscode",
+        "ext_flutter"
+      ]
+    },
+    {
+      "id": "dotnet_csharp",
+      "name": "پکیج دسکتاپ ویندوز و C# / .NET",
+      "name_en": "Windows Desktop & C# / .NET",
+      "subtitle": ".NET SDK 8, Visual Studio IDE, SQLite, Git, VS Code, C# Dev Kit",
+      "items": [
+        "dotnet8",
+        "visualstudio",
+        "sqlite",
+        "git",
+        "vscode",
+        "ext_csharp"
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "پکیج برنامه‌نویسی سیستم (C++ / Rust / Go)",
+      "name_en": "Systems Programming (C/C++, Rust, Go)",
+      "subtitle": "GCC MinGW, CMake, Ninja, Rust, Go, Git, Windows Terminal, VS Code",
+      "items": [
+        "gcc",
+        "cmake",
+        "ninja",
+        "rust",
+        "go",
+        "git",
+        "wt",
+        "vscode"
+      ]
+    },
+    {
+      "id": "vscode_ultimate",
+      "name": "پکیج کامل افزونه‌های طلایی VS Code",
+      "name_en": "VS Code Ultimate Extensions Pack",
+      "subtitle": "۱۴ افزونه ضروری برای پایتون، وب، گیت، API، خطایابی و ظاهر زیبا",
+      "items": [
+        "vscode",
+        "ext_python",
+        "ext_pylance",
+        "ext_ruff",
+        "ext_eslint",
+        "ext_prettier",
+        "ext_tailwind",
+        "ext_gitlens",
+        "ext_gitgraph",
+        "ext_liveserver",
+        "ext_errorlens",
+        "ext_thunder",
+        "ext_icons",
+        "ext_todotree"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "python",
+      "name": "Python 3.12",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "python",
+      "install_method": "winget",
+      "install_target": "Python.Python.3.12",
+      "approx_size_mb": 26.0,
+      "description": "زبان برنامه‌نویسی پایتون به همراه pip و محیط اجرای کامل",
+      "requires": [],
+      "command": "python",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js (LTS)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "OpenJS.NodeJS.LTS",
+      "approx_size_mb": 32.0,
+      "description": "محیط اجرای جاوااسکریپت نسخه پایدار (LTS) به همراه npm",
+      "requires": [],
+      "command": "node",
+      "args": [
+        "-v"
+      ]
+    },
+    {
+      "id": "bun",
+      "name": "Bun (JS Runtime)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Oven-sh.Bun",
+      "approx_size_mb": 42.0,
+      "description": "محیط اجرای فوق‌سریع جاوااسکریپت و تایپ‌اسکریپت",
+      "requires": [],
+      "command": "bun",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "DenoLand.Deno",
+      "approx_size_mb": 45.0,
+      "description": "محیط اجرای امن و مدرن برای JavaScript و TypeScript",
+      "requires": [],
+      "command": "deno",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "php",
+      "name": "PHP 8.3",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "PHP.PHP.8.3",
+      "approx_size_mb": 34.0,
+      "description": "زبان برنامه‌نویسی سمت سرور PHP برای وب و ربات‌ها",
+      "requires": [],
+      "command": "php",
+      "args": [
+        "-v"
+      ],
+      "fallback_paths": [
+        "C:\\xampp\\php\\php.exe",
+        "C:\\php\\php.exe",
+        "C:\\laragon\\bin\\php"
+      ]
+    },
+    {
+      "id": "dotnet8",
+      "name": ".NET SDK 8 (C#)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.DotNet.SDK.8",
+      "approx_size_mb": 215.0,
+      "description": "کیت توسعه دات‌نت ۸ برای C#، ویندوز فرم، WPF و ASP.NET",
+      "requires": [],
+      "command": "dotnet",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "dotnet9",
+      "name": ".NET SDK 9 (C#)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.DotNet.SDK.9",
+      "approx_size_mb": 225.0,
+      "description": "کیت توسعه دات‌نت ۹ (جدیدترین نسل دات‌نت)",
+      "requires": [],
+      "command": "dotnet",
+      "args": [
+        "--list-sdks"
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java JDK 21 (OpenJDK)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.OpenJDK.21",
+      "approx_size_mb": 185.0,
+      "description": "کیت توسعه جاوا ۲۱ برای بک‌اند، اسپرینگ و اندروید",
+      "requires": [],
+      "command": "java",
+      "args": [
+        "-version"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go (Golang)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "GoLang.Go",
+      "approx_size_mb": 74.0,
+      "description": "زبان سریع، ساده و هم‌روند گوگل برای سرویس‌های مقیاس‌پذیر",
+      "requires": [],
+      "command": "go",
+      "args": [
+        "version"
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust (rustc / cargo)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Rustlang.Rustup",
+      "approx_size_mb": 160.0,
+      "description": "زبان سطح‌سیستم با ایمنی حافظه بالا به همراه Cargo",
+      "requires": [],
+      "command": "rustc",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "gcc",
+      "name": "C/C++ (GCC MinGW)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "BrechtSanders.WinLibs.POSIX.UCRT",
+      "approx_size_mb": 195.0,
+      "description": "کامپایلر استاندارد C و C++ روی ویندوز (MinGW-w64)",
+      "requires": [],
+      "command": "gcc",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "clang",
+      "name": "LLVM / Clang (C/C++)",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "LLVM.LLVM",
+      "approx_size_mb": 310.0,
+      "description": "کامپایلر مدرن و سریع Clang/LLVM برای C و C++",
+      "requires": [],
+      "command": "clang",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby + DevKit",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "RubyInstallerTeam.RubyWithDevKit.3.3",
+      "approx_size_mb": 145.0,
+      "description": "زبان برنامه‌نویسی Ruby به همراه DevKit",
+      "requires": [],
+      "command": "ruby",
+      "args": [
+        "-v"
+      ]
+    },
+    {
+      "id": "dart",
+      "name": "Dart SDK",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Google.DartSDK",
+      "approx_size_mb": 210.0,
+      "description": "زبان برنامه‌نویسی Dart (پایه فریمورک Flutter)",
+      "requires": [],
+      "command": "dart",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "zig",
+      "name": "Zig Language",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "zig.zig",
+      "approx_size_mb": 52.0,
+      "description": "زبان سیستم‌سطح مدرن و جایگزین قدرتمند C",
+      "requires": [],
+      "command": "zig",
+      "args": [
+        "version"
+      ]
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "category": "Languages",
+      "category_fa": "زبان‌های برنامه‌نویسی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "DEVCOM.Lua",
+      "approx_size_mb": 4.0,
+      "description": "زبان اسکریپت‌نویسی سبک برای بازی‌سازی و افزونه‌ها",
+      "requires": [],
+      "command": "lua",
+      "args": [
+        "-v"
+      ]
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Microsoft.VisualStudioCode",
+      "approx_size_mb": 102.0,
+      "description": "محبوب‌ترین ویرایشگر کد سبک و قابل گسترش مایکروسافت",
+      "requires": [],
+      "command": "code",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+        "%ProgramFiles%\\Microsoft VS Code\\Code.exe"
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor AI Editor",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Anysphere.Cursor",
+      "approx_size_mb": 125.0,
+      "description": "ویرایشگر کد مبتنی بر هوش مصنوعی بر پایه VS Code",
+      "requires": [],
+      "command": "cursor",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Programs\\cursor\\Cursor.exe"
+      ]
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf AI Editor",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Codeium.Windsurf",
+      "approx_size_mb": 130.0,
+      "description": "محیط توسعه هوشمند با ایجنت برنامه‌نویسی Codeium",
+      "requires": [],
+      "command": "windsurf",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Programs\\Windsurf\\Windsurf.exe"
+      ]
+    },
+    {
+      "id": "visualstudio",
+      "name": "Visual Studio IDE",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "visualstudio",
+      "install_method": "winget",
+      "install_target": "Microsoft.VisualStudio.2022.Community",
+      "approx_size_mb": 1800.0,
+      "description": "محیط توسعه کامل ویژوال استودیو (تشخیص نسخه‌های ۲۰۱۵ تا ۲۰۲۲)",
+      "requires": [],
+      "command": "devenv",
+      "args": []
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm Community",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "JetBrains.PyCharm.Community",
+      "approx_size_mb": 460.0,
+      "description": "محیط توسعه اختصاصی و قدرتمند پایتون از JetBrains",
+      "requires": [],
+      "command": "pycharm64",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\JetBrains\\PyCharm Community Edition\\bin\\pycharm64.exe",
+        "%LOCALAPPDATA%\\Programs\\PyCharm Community\\bin\\pycharm64.exe"
+      ]
+    },
+    {
+      "id": "intellij",
+      "name": "IntelliJ IDEA Community",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "JetBrains.IntelliJIDEA.Community",
+      "approx_size_mb": 650.0,
+      "description": "محیط توسعه حرفه‌ای جاوا و کاتلین از JetBrains",
+      "requires": [],
+      "command": "idea64",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\JetBrains\\IntelliJ IDEA Community Edition\\bin\\idea64.exe"
+      ]
+    },
+    {
+      "id": "androidstudio",
+      "name": "Android Studio",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Google.AndroidStudio",
+      "approx_size_mb": 1150.0,
+      "description": "محیط توسعه رسمی اپلیکیشن‌های اندروید و شبیه‌ساز موبایل",
+      "requires": [],
+      "command": "studio64",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\Android\\Android Studio\\bin\\studio64.exe"
+      ]
+    },
+    {
+      "id": "sublimetext",
+      "name": "Sublime Text 4",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "SublimeHQ.SublimeText.4",
+      "approx_size_mb": 22.0,
+      "description": "ویرایشگر کد فوق‌العاده سبک و سریع برای سیستم‌های کم‌مصرف",
+      "requires": [],
+      "command": "subl",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%ProgramFiles%\\Sublime Text\\sublime_text.exe"
+      ]
+    },
+    {
+      "id": "notepadpp",
+      "name": "Notepad++",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Notepad++.Notepad++",
+      "approx_size_mb": 5.5,
+      "description": "ویرایشگر متنی سبک با پشتیبانی کامل از کد و UTF-8",
+      "requires": [],
+      "command": "notepad++",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\Notepad++\\notepad++.exe",
+        "%ProgramFiles(x86)%\\Notepad++\\notepad++.exe"
+      ]
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Neovim.Neovim",
+      "approx_size_mb": 16.0,
+      "description": "ویرایشگر مدرن و سریع تحت ترمینال",
+      "requires": [],
+      "command": "nvim",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "zed",
+      "name": "Zed Editor",
+      "category": "IDEs & Editors",
+      "category_fa": "محیط‌های توسعه (IDE)",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "ZedIndustries.Zed",
+      "approx_size_mb": 58.0,
+      "description": "ویرایشگر کد نسل جدید نوشته‌شده با Rust با سرعت بسیار بالا",
+      "requires": [],
+      "command": "zed",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Programs\\Zed\\Zed.exe"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Git.Git",
+      "approx_size_mb": 64.0,
+      "description": "سیستم کنترل نسخه ضروری برای تمام برنامه‌نویسان",
+      "requires": [],
+      "command": "git",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "gitlfs",
+      "name": "Git LFS",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "GitHub.GitLFS",
+      "approx_size_mb": 11.0,
+      "description": "مدیریت فایل‌های حجیم (مدل AI، ویدیو، دیتاست) در Git",
+      "requires": [
+        "git"
+      ],
+      "command": "git-lfs",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "gh",
+      "name": "GitHub CLI (gh)",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "GitHub.cli",
+      "approx_size_mb": 14.0,
+      "description": "مدیریت مخازن و Pull Requestهای گیت‌هاب از ترمینال",
+      "requires": [],
+      "command": "gh",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "githubdesktop",
+      "name": "GitHub Desktop",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "GitHub.GitHubDesktop",
+      "approx_size_mb": 140.0,
+      "description": "رابط گرافیکی ساده و زیبا برای کار با گیت و گیت‌هاب",
+      "requires": [],
+      "command": "github",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\GitHubDesktop\\GitHubDesktop.exe"
+      ]
+    },
+    {
+      "id": "lazygit",
+      "name": "LazyGit (TUI)",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "JesseDuffield.lazygit",
+      "approx_size_mb": 15.0,
+      "description": "رابط کاربری فوق‌العاده سریع و زیبای گیت داخل ترمینال",
+      "requires": [
+        "git"
+      ],
+      "command": "lazygit",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "wt",
+      "name": "Windows Terminal",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.WindowsTerminal",
+      "approx_size_mb": 38.0,
+      "description": "ترمینال مدرن، تب‌دار و سریع مایکروسافت",
+      "requires": [],
+      "command": "wt",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "pwsh7",
+      "name": "PowerShell 7",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.PowerShell",
+      "approx_size_mb": 108.0,
+      "description": "نسخه مدرن، سریع و کراس‌پلتفرم PowerShell",
+      "requires": [],
+      "command": "pwsh",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "wsl",
+      "name": "WSL (Linux on Windows)",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Microsoft.WSL",
+      "approx_size_mb": 55.0,
+      "description": "اجرای محیط لینوکس اوبونتو به‌صورت بومی داخل ویندوز",
+      "requires": [],
+      "command": "wsl",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Kitware.CMake",
+      "approx_size_mb": 46.0,
+      "description": "ابزار ساخت پروژه‌های C/C++ و برخی کتابخانه‌های پایتون",
+      "requires": [],
+      "command": "cmake",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja Build",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Ninja-build.Ninja",
+      "approx_size_mb": 1.2,
+      "description": "سیستم کامپایل فوق‌سریع مکمل CMake",
+      "requires": [],
+      "command": "ninja",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "make",
+      "name": "GNU Make",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "ezwinports.make",
+      "approx_size_mb": 2.5,
+      "description": "اجرای فایل‌های Makefile در پروژه‌های لینوکسی",
+      "requires": [],
+      "command": "make",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Gyan.FFmpeg",
+      "approx_size_mb": 135.0,
+      "description": "ابزار قدرتمند پردازش و تبدیل ویدیو و صدا از خط فرمان",
+      "requires": [],
+      "command": "ffmpeg",
+      "args": [
+        "-version"
+      ]
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "7zip.7zip",
+      "approx_size_mb": 1.8,
+      "description": "فشرده‌سازی و استخراج سریع فایل‌ها و آرشیوها",
+      "requires": [],
+      "command": "7z",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\7-Zip\\7z.exe"
+      ]
+    },
+    {
+      "id": "jq",
+      "name": "jq (JSON Processor)",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "jqlang.jq",
+      "approx_size_mb": 3.5,
+      "description": "فیلتر و پردازش سریع فایل‌ها و خروجی‌های JSON در ترمینال",
+      "requires": [],
+      "command": "jq",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep (rg)",
+      "category": "Core Tools",
+      "category_fa": "گیت، ترمینال و ابزارهای پایه",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "BurntSushi.ripgrep.MSVC",
+      "approx_size_mb": 2.4,
+      "description": "جستجوی فوق‌سریع متن داخل کل کدهای پروژه",
+      "requires": [],
+      "command": "rg",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL Server",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Oracle.MySQL",
+      "approx_size_mb": 320.0,
+      "description": "محبوب‌ترین پایگاه داده رابطه‌ای برای وب و PHP",
+      "requires": [],
+      "command": "mysql",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "C:\\xampp\\mysql\\bin\\mysql.exe",
+        "%ProgramFiles%\\MySQL\\MySQL Server 8.0\\bin\\mysql.exe",
+        "%ProgramFiles%\\MySQL\\MySQL Server 8.4\\bin\\mysql.exe"
+      ]
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB Server",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "MariaDB.Server",
+      "approx_size_mb": 78.0,
+      "description": "جایگزین متن‌باز و سریع MySQL",
+      "requires": [],
+      "command": "mariadb",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "PostgreSQL.PostgreSQL",
+      "approx_size_mb": 360.0,
+      "description": "پایگاه داده پیشرفته و استاندارد صنعتی PostgreSQL",
+      "requires": [],
+      "command": "psql",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite CLI",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "SQLite.SQLite",
+      "approx_size_mb": 3.2,
+      "description": "پایگاه داده فایل‌محور، سبک و بدون نیاز به سرور",
+      "requires": [],
+      "command": "sqlite3",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "mongosh",
+      "name": "MongoDB Shell",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "MongoDB.Shell",
+      "approx_size_mb": 45.0,
+      "description": "رابط خط فرمان پایگاه داده NoSQL مانگو‌دی‌بی",
+      "requires": [],
+      "command": "mongosh",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "mongocompass",
+      "name": "MongoDB Compass",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "MongoDB.Compass.Full",
+      "approx_size_mb": 145.0,
+      "description": "رابط گرافیکی رسمی مدیریت دیتابیس MongoDB",
+      "requires": [],
+      "command": "MongoDBCompass",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\MongoDBCompass\\MongoDBCompass.exe"
+      ]
+    },
+    {
+      "id": "xampp",
+      "name": "XAMPP (Apache/PHP/MySQL)",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "ApacheFriends.Xampp.8.2",
+      "approx_size_mb": 155.0,
+      "description": "پکیج آماده سرور محلی Apache، PHP و MySQL",
+      "requires": [],
+      "command": "xampp-control",
+      "args": [],
+      "fallback_paths": [
+        "C:\\xampp\\xampp-control.exe"
+      ]
+    },
+    {
+      "id": "laragon",
+      "name": "Laragon",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "LeNgocKhoa.Laragon",
+      "approx_size_mb": 170.0,
+      "description": "محیط توسعه لوکال فوق‌سریع و سبک برای PHP، Node و MySQL",
+      "requires": [],
+      "command": "laragon",
+      "args": [],
+      "fallback_paths": [
+        "C:\\laragon\\laragon.exe"
+      ]
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "DBeaver.DBeaver.Community",
+      "approx_size_mb": 125.0,
+      "description": "مدیریت گرافیکی همه‌کاره برای MySQL، PostgreSQL، SQLite و غیره",
+      "requires": [],
+      "command": "dbeaver",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\DBeaver\\dbeaver.exe",
+        "%ProgramFiles%\\DBeaver\\dbeaver.exe"
+      ]
+    },
+    {
+      "id": "heidisql",
+      "name": "HeidiSQL",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "HeidiSQL.HeidiSQL",
+      "approx_size_mb": 15.0,
+      "description": "کلاینت فوق‌العاده سبک و سریع برای مدیریت MySQL/MariaDB",
+      "requires": [],
+      "command": "heidisql",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\HeidiSQL\\heidisql.exe"
+      ]
+    },
+    {
+      "id": "pgadmin",
+      "name": "pgAdmin 4",
+      "category": "Databases",
+      "category_fa": "دیتابیس و سرور محلی",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "PostgreSQL.pgAdmin",
+      "approx_size_mb": 180.0,
+      "description": "رابط گرافیکی رسمی مدیریت پایگاه داده PostgreSQL",
+      "requires": [],
+      "command": "pgAdmin4",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\pgAdmin 4\\runtime\\pgAdmin4.exe",
+        "%LOCALAPPDATA%\\Programs\\pgAdmin 4\\runtime\\pgAdmin4.exe"
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker Desktop",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Docker.DockerDesktop",
+      "approx_size_mb": 540.0,
+      "description": "ساخت و اجرای کانتینرهای ایزوله برای سرویس‌ها و دیتابیس‌ها",
+      "requires": [],
+      "command": "docker",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "kubectl",
+      "name": "Kubernetes CLI (kubectl)",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Kubernetes.kubectl",
+      "approx_size_mb": 52.0,
+      "description": "ابزار خط فرمان مدیریت کلاسترهای کوبرنتیز",
+      "requires": [],
+      "command": "kubectl",
+      "args": [
+        "version",
+        "--client"
+      ]
+    },
+    {
+      "id": "helm",
+      "name": "Helm (Kubernetes)",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Helm.Helm",
+      "approx_size_mb": 16.0,
+      "description": "مدیر بسته کوبرنتیز برای استقرار سرویس‌ها",
+      "requires": [],
+      "command": "helm",
+      "args": [
+        "version",
+        "--short"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Hashicorp.Terraform",
+      "approx_size_mb": 28.0,
+      "description": "ابزار Infrastructure as Code برای مدیریت زیرساخت ابری",
+      "requires": [],
+      "command": "terraform",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "awscli",
+      "name": "AWS CLI v2",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Amazon.AWSCLI",
+      "approx_size_mb": 45.0,
+      "description": "ابزار خط فرمان رسمی آمازون وب سرویسز (AWS)",
+      "requires": [],
+      "command": "aws",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Postman.Postman",
+      "approx_size_mb": 165.0,
+      "description": "ابزار محبوب تست، دیباگ و مستندسازی APIها",
+      "requires": [],
+      "command": "postman",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Postman\\Postman.exe"
+      ]
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno API Client",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Bruno.Bruno",
+      "approx_size_mb": 88.0,
+      "description": "جایگزین سبک، آفلاین و سریع Postman (بدون نیاز به لاگین)",
+      "requires": [],
+      "command": "bruno",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Programs\\bruno\\Bruno.exe"
+      ]
+    },
+    {
+      "id": "insomnia",
+      "name": "Insomnia",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Insomnia.Insomnia",
+      "approx_size_mb": 145.0,
+      "description": "کلاینت زیبا و سریع برای تست REST و GraphQL",
+      "requires": [],
+      "command": "insomnia",
+      "args": [],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\insomnia\\Insomnia.exe"
+      ]
+    },
+    {
+      "id": "ngrok",
+      "name": "Ngrok",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Ngrok.Ngrok",
+      "approx_size_mb": 14.0,
+      "description": "لینک‌دهی موقت لوکال‌هاست به اینترنت (عالی برای وب‌هوک تلگرام)",
+      "requires": [],
+      "command": "ngrok",
+      "args": [
+        "version"
+      ]
+    },
+    {
+      "id": "cloudflared",
+      "name": "Cloudflare Tunnel",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Cloudflare.cloudflared",
+      "approx_size_mb": 36.0,
+      "description": "تونل امن و رایگان کلودفلر برای انتشار لوکال‌هاست",
+      "requires": [],
+      "command": "cloudflared",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "curl",
+      "name": "cURL",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "cURL.cURL",
+      "approx_size_mb": 4.5,
+      "description": "ارسال درخواست‌های شبکه و HTTP مستقیم از ترمینال",
+      "requires": [],
+      "command": "curl.exe",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "filezilla",
+      "name": "FileZilla FTP Client",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "TimKosse.FileZilla.Client",
+      "approx_size_mb": 13.0,
+      "description": "آپلود و مدیریت سریع فایل‌ها روی هاست و سرور از طریق FTP/SFTP",
+      "requires": [],
+      "command": "filezilla",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\FileZilla FTP Client\\filezilla.exe"
+      ]
+    },
+    {
+      "id": "winscp",
+      "name": "WinSCP (SFTP/SCP)",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "WinSCP.WinSCP",
+      "approx_size_mb": 12.0,
+      "description": "انتقال امن فایل به سرورهای لینوکسی از طریق SFTP و SCP",
+      "requires": [],
+      "command": "winscp",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles(x86)%\\WinSCP\\WinSCP.exe",
+        "%LOCALAPPDATA%\\Programs\\WinSCP\\WinSCP.exe"
+      ]
+    },
+    {
+      "id": "putty",
+      "name": "PuTTY (SSH Client)",
+      "category": "DevOps & API",
+      "category_fa": "دواپس، کلود و تست API",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "PuTTY.PuTTY",
+      "approx_size_mb": 3.8,
+      "description": "کلاینت کلاسیک و سبک SSH برای اتصال به سرورها",
+      "requires": [],
+      "command": "putty",
+      "args": [],
+      "fallback_paths": [
+        "%ProgramFiles%\\PuTTY\\putty.exe"
+      ]
+    },
+    {
+      "id": "pip",
+      "name": "pip (Python)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "python_ensurepip",
+      "install_target": "ensurepip",
+      "approx_size_mb": 3.0,
+      "description": "مدیر بسته استاندارد و رسمی پایتون",
+      "requires": [
+        "python"
+      ],
+      "command": "pip",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "uv",
+      "name": "uv (Ultra-Fast Python)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "astral-sh.uv",
+      "approx_size_mb": 14.0,
+      "description": "مدیر بسته و محیط مجازی فوق‌سریع پایتون (۱۰ تا ۱۰۰ برابر سریع‌تر از pip)",
+      "requires": [],
+      "command": "uv",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry (Python)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "pip",
+      "install_target": "poetry",
+      "approx_size_mb": 12.0,
+      "description": "مدیریت حرفه‌ای وابستگی‌ها و پکیج‌سازی پایتون",
+      "requires": [
+        "python"
+      ],
+      "command": "poetry",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "pipenv",
+      "name": "Pipenv",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "pip",
+      "install_target": "pipenv",
+      "approx_size_mb": 9.0,
+      "description": "مدیریت همزمان محیط مجازی و بسته‌های پایتون",
+      "requires": [
+        "python"
+      ],
+      "command": "pipenv",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "miniconda",
+      "name": "Miniconda (Conda)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "Anaconda.Miniconda3",
+      "approx_size_mb": 92.0,
+      "description": "محیط ایزوله و مدیر بسته محبوب علم داده و هوش مصنوعی",
+      "requires": [],
+      "command": "conda",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%USERPROFILE%\\miniconda3\\Scripts\\conda.exe",
+        "C:\\ProgramData\\miniconda3\\Scripts\\conda.exe"
+      ]
+    },
+    {
+      "id": "npm",
+      "name": "npm (Node.js)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "OpenJS.NodeJS.LTS",
+      "approx_size_mb": 32.0,
+      "description": "مدیر بسته رسمی اکوسیستم جاوااسکریپت",
+      "requires": [],
+      "command": "npm",
+      "args": [
+        "-v"
+      ]
+    },
+    {
+      "id": "pnpm",
+      "name": "pnpm",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "pnpm",
+      "approx_size_mb": 12.0,
+      "description": "مدیر بسته بسیار سریع و صرفه‌جو در فضای هارد برای JS",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "pnpm"
+    },
+    {
+      "id": "yarn",
+      "name": "Yarn",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "yarn",
+      "approx_size_mb": 5.5,
+      "description": "مدیر بسته جایگزین npm برای پروژه‌های وب",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "yarn"
+    },
+    {
+      "id": "composer",
+      "name": "Composer (PHP)",
+      "category": "Package Managers",
+      "category_fa": "مدیریت بسته‌ها",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Composer.Composer",
+      "approx_size_mb": 3.5,
+      "description": "مدیر وابستگی‌های زبان PHP و فریمورک لاراول",
+      "requires": [
+        "php"
+      ],
+      "command": "composer",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript (tsc)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "typescript",
+      "approx_size_mb": 23.0,
+      "description": "تایپ‌اسکریپت برای نوشتن کدهای جاوااسکریپت تایپ‌دار و ایمن",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "typescript"
+    },
+    {
+      "id": "vite",
+      "name": "Vite (React/Vue/Svelte)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "vite",
+      "approx_size_mb": 11.0,
+      "description": "ابزار ساخت فوق‌سریع برای پروژه‌های مدرن React، Vue و Svelte",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "vite"
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS CLI",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "tailwindcss",
+      "approx_size_mb": 14.0,
+      "description": "فریمورک مدرن و محبوب طراحی رابط کاربری با CSS",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "tailwindcss"
+    },
+    {
+      "id": "nextjs_cli",
+      "name": "Next.js (create-next-app)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "create-next-app",
+      "approx_size_mb": 4.0,
+      "description": "ساخت سریع پروژه‌های فول‌استک React با فریمورک Next.js",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "create-next-app"
+    },
+    {
+      "id": "nuxt_cli",
+      "name": "Nuxt CLI (nuxi)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "nuxi",
+      "approx_size_mb": 8.5,
+      "description": "فریمورک فول‌استک مدرن بر پایه Vue.js",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "nuxi"
+    },
+    {
+      "id": "vue_cli",
+      "name": "Vue CLI",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "@vue/cli",
+      "approx_size_mb": 26.0,
+      "description": "ابزار خط فرمان رسمی فریمورک Vue.js",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "@vue/cli"
+    },
+    {
+      "id": "angular_cli",
+      "name": "Angular CLI",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "@angular/cli",
+      "approx_size_mb": 35.0,
+      "description": "ابزار خط فرمان رسمی فریمورک Angular",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "@angular/cli"
+    },
+    {
+      "id": "astro_cli",
+      "name": "Astro (create-astro)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "create-astro",
+      "approx_size_mb": 4.5,
+      "description": "ساخت سریع وب‌سایت‌های فوق‌سبک و بهینه برای سئو با Astro",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "create-astro"
+    },
+    {
+      "id": "nestjs_cli",
+      "name": "NestJS CLI",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "@nestjs/cli",
+      "approx_size_mb": 19.0,
+      "description": "فریمورک ساختاریافته و حرفه‌ای بک‌اند با TypeScript",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "@nestjs/cli"
+    },
+    {
+      "id": "express_gen",
+      "name": "Express Generator",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "express-generator",
+      "approx_size_mb": 2.2,
+      "description": "ایجاد سریع اسکلت پروژه‌های بک‌اند Express.js",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "express-generator"
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma ORM CLI",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "prisma",
+      "approx_size_mb": 32.0,
+      "description": "ORM مدرن و تایپ‌دار برای اتصال Node.js/TS به دیتابیس",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "prisma"
+    },
+    {
+      "id": "drizzle",
+      "name": "Drizzle Kit",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "drizzle-kit",
+      "approx_size_mb": 12.0,
+      "description": "ابزار سبک و فوق‌سریع مدیریت Schema و Migration در TypeScript",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "drizzle-kit"
+    },
+    {
+      "id": "tsx",
+      "name": "tsx (Run TypeScript)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "tsx",
+      "approx_size_mb": 9.0,
+      "description": "اجرای مستقیم و سریع فایل‌های TypeScript بدون نیاز به تنظیمات",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "tsx"
+    },
+    {
+      "id": "nodemon",
+      "name": "Nodemon",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "nodemon",
+      "approx_size_mb": 4.5,
+      "description": "ری‌استارت خودکار سرور Node.js با هر بار ذخیره کد",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "nodemon"
+    },
+    {
+      "id": "pm2",
+      "name": "PM2 Process Manager",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "pm2",
+      "approx_size_mb": 16.0,
+      "description": "مدیریت و زنده نگه‌داشتن دائمی سرویس‌های Node.js و ربات‌ها",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "pm2"
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "eslint",
+      "approx_size_mb": 14.0,
+      "description": "خطایابی و استانداردسازی کدهای JavaScript و TypeScript",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "eslint"
+    },
+    {
+      "id": "prettier",
+      "name": "Prettier",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "prettier",
+      "approx_size_mb": 8.5,
+      "description": "مرتب‌سازی و زیباسازی خودکار کدهای وب",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "prettier"
+    },
+    {
+      "id": "biome",
+      "name": "Biome (Linter+Formatter)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "@biomejs/biome",
+      "approx_size_mb": 28.0,
+      "description": "جایگزین فوق‌سریع ESLint + Prettier نوشته‌شده با Rust",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "@biomejs/biome"
+    },
+    {
+      "id": "http_server",
+      "name": "http-server",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "http-server",
+      "approx_size_mb": 3.5,
+      "description": "اجرای فوری سرور محلی برای تست فایل‌های استاتیک HTML/JS",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "http-server"
+    },
+    {
+      "id": "serve",
+      "name": "Serve (Vercel)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "serve",
+      "approx_size_mb": 5.2,
+      "description": "اجرای سریع سایت‌های استاتیک و بیلدهای React/Vite",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "serve"
+    },
+    {
+      "id": "turbo",
+      "name": "Turborepo",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "turbo",
+      "approx_size_mb": 18.0,
+      "description": "سیستم بیلد فوق‌سریع برای پروژه‌های Monorepo جاوااسکریپت",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "turbo"
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "vitest",
+      "approx_size_mb": 15.0,
+      "description": "فریمورک تست‌نویسی مدرن و فوق‌سریع برای پروژه‌های Vite/JS",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "vitest"
+    },
+    {
+      "id": "jest",
+      "name": "Jest Testing",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "jest",
+      "approx_size_mb": 28.0,
+      "description": "فریمورک محبوب تست واحد جاوااسکریپت و React",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "jest"
+    },
+    {
+      "id": "expo_cli",
+      "name": "Expo CLI (React Native)",
+      "category": "JS & Web Frameworks",
+      "category_fa": "فریمورک‌ها و ابزارهای JS/وب",
+      "check_type": "npm_global",
+      "install_method": "npm",
+      "install_target": "expo-cli",
+      "approx_size_mb": 22.0,
+      "description": "ساخت و تست سریع اپلیکیشن‌های موبایل با React Native",
+      "requires": [
+        "nodejs"
+      ],
+      "package_name": "expo-cli"
+    },
+    {
+      "id": "py_django",
+      "name": "Django",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "django",
+      "approx_size_mb": 11.5,
+      "description": "فریمورک وب جامع و قدرتمند پایتون با پنل ادمین آماده",
+      "requires": [
+        "python"
+      ],
+      "package_name": "django"
+    },
+    {
+      "id": "py_drf",
+      "name": "Django REST Framework",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "djangorestframework",
+      "approx_size_mb": 2.8,
+      "description": "ساخت حرفه‌ای REST API روی فریمورک Django",
+      "requires": [
+        "python"
+      ],
+      "package_name": "djangorestframework"
+    },
+    {
+      "id": "py_flask",
+      "name": "Flask",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "flask",
+      "approx_size_mb": 1.8,
+      "description": "میکروفریمورک سبک و انعطاف‌پذیر برای وب و میکروسرویس",
+      "requires": [
+        "python"
+      ],
+      "package_name": "flask"
+    },
+    {
+      "id": "py_fastapi",
+      "name": "FastAPI + Uvicorn",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "fastapi uvicorn",
+      "approx_size_mb": 4.5,
+      "description": "سریع‌ترین فریمورک مدرن پایتون برای ساخت API با مستندسازی خودکار",
+      "requires": [
+        "python"
+      ],
+      "package_name": "fastapi"
+    },
+    {
+      "id": "py_pydantic",
+      "name": "Pydantic",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pydantic",
+      "approx_size_mb": 3.5,
+      "description": "اعتبارسنجی سریع داده‌ها و مدل‌ها در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pydantic"
+    },
+    {
+      "id": "py_requests",
+      "name": "Requests",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "requests",
+      "approx_size_mb": 1.5,
+      "description": "کتابخانه استاندارد ارسال درخواست‌های HTTP و اتصال به API",
+      "requires": [
+        "python"
+      ],
+      "package_name": "requests"
+    },
+    {
+      "id": "py_httpx",
+      "name": "HTTPX (Async HTTP)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "httpx",
+      "approx_size_mb": 2.2,
+      "description": "کلاینت مدرن HTTP با پشتیبانی کامل از Async/Await و HTTP/2",
+      "requires": [
+        "python"
+      ],
+      "package_name": "httpx"
+    },
+    {
+      "id": "py_aiohttp",
+      "name": "aiohttp",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "aiohttp",
+      "approx_size_mb": 4.0,
+      "description": "کلاینت و سرور ناهمزمان فوق‌سریع HTTP و WebSocket",
+      "requires": [
+        "python"
+      ],
+      "package_name": "aiohttp"
+    },
+    {
+      "id": "py_websockets",
+      "name": "websockets",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "websockets",
+      "approx_size_mb": 1.2,
+      "description": "پیاده‌سازی ارتباطات زنده و لحظه‌ای WebSocket",
+      "requires": [
+        "python"
+      ],
+      "package_name": "websockets"
+    },
+    {
+      "id": "py_sqlalchemy",
+      "name": "SQLAlchemy",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "sqlalchemy",
+      "approx_size_mb": 5.5,
+      "description": "ORM قدرتمند برای اتصال پایتون به انواع دیتابیس SQL",
+      "requires": [
+        "python"
+      ],
+      "package_name": "sqlalchemy"
+    },
+    {
+      "id": "py_alembic",
+      "name": "Alembic (DB Migrations)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "alembic",
+      "approx_size_mb": 1.8,
+      "description": "مدیریت تغییرات ساختار دیتابیس (Migration) برای SQLAlchemy",
+      "requires": [
+        "python"
+      ],
+      "package_name": "alembic"
+    },
+    {
+      "id": "py_pymysql",
+      "name": "PyMySQL",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pymysql",
+      "approx_size_mb": 0.9,
+      "description": "درایور خالص پایتون برای اتصال به دیتابیس MySQL/MariaDB",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pymysql"
+    },
+    {
+      "id": "py_psycopg2",
+      "name": "psycopg2-binary (Postgres)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "psycopg2-binary",
+      "approx_size_mb": 3.2,
+      "description": "درایور رسمی و سریع اتصال پایتون به PostgreSQL",
+      "requires": [
+        "python"
+      ],
+      "package_name": "psycopg2-binary"
+    },
+    {
+      "id": "py_pymongo",
+      "name": "PyMongo (MongoDB)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pymongo",
+      "approx_size_mb": 2.5,
+      "description": "درایور رسمی اتصال پایتون به پایگاه داده MongoDB",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pymongo"
+    },
+    {
+      "id": "py_redis",
+      "name": "redis-py",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "redis",
+      "approx_size_mb": 1.5,
+      "description": "کلاینت رسمی اتصال پایتون به کش و صف پیام Redis",
+      "requires": [
+        "python"
+      ],
+      "package_name": "redis"
+    },
+    {
+      "id": "py_celery",
+      "name": "Celery (Task Queue)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "celery",
+      "approx_size_mb": 6.5,
+      "description": "اجرای تسک‌های پس‌زمینه و زمان‌بندی‌شده در مقیاس بالا",
+      "requires": [
+        "python"
+      ],
+      "package_name": "celery"
+    },
+    {
+      "id": "py_tgbot",
+      "name": "python-telegram-bot",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "python-telegram-bot",
+      "approx_size_mb": 4.2,
+      "description": "کتابخانه محبوب و استاندارد ساخت ربات تلگرام",
+      "requires": [
+        "python"
+      ],
+      "package_name": "python-telegram-bot"
+    },
+    {
+      "id": "py_aiogram",
+      "name": "Aiogram (Async TG Bot)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "aiogram",
+      "approx_size_mb": 3.8,
+      "description": "فریمورک مدرن و فوق‌سریع Async برای ساخت ربات‌های تلگرام",
+      "requires": [
+        "python"
+      ],
+      "package_name": "aiogram"
+    },
+    {
+      "id": "py_telethon",
+      "name": "Telethon (TG Client)",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "telethon",
+      "approx_size_mb": 2.4,
+      "description": "کتابخانه کلاینت تلگرام برای مدیریت اکانت، کانال و سلف‌بات",
+      "requires": [
+        "python"
+      ],
+      "package_name": "telethon"
+    },
+    {
+      "id": "py_discord",
+      "name": "discord.py",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "discord.py",
+      "approx_size_mb": 3.5,
+      "description": "ساخت ربات‌های حرفه‌ای برای سرورهای Discord",
+      "requires": [
+        "python"
+      ],
+      "package_name": "discord.py"
+    },
+    {
+      "id": "py_dotenv",
+      "name": "python-dotenv",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "python-dotenv",
+      "approx_size_mb": 0.4,
+      "description": "خواندن امن کلیدهای API و تنظیمات از فایل .env",
+      "requires": [
+        "python"
+      ],
+      "package_name": "python-dotenv"
+    },
+    {
+      "id": "py_cryptography",
+      "name": "Cryptography",
+      "category": "Python Web & Bots",
+      "category_fa": "پایتون: وب، API و ربات",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "cryptography",
+      "approx_size_mb": 6.5,
+      "description": "رمزنگاری استاندارد، تولید کلید و امنیت داده در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "cryptography"
+    },
+    {
+      "id": "py_numpy",
+      "name": "NumPy",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "numpy",
+      "approx_size_mb": 16.5,
+      "description": "پایه محاسبات عددی، ماتریس‌ها و هوش مصنوعی در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "numpy"
+    },
+    {
+      "id": "py_pandas",
+      "name": "Pandas",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pandas",
+      "approx_size_mb": 28.0,
+      "description": "تحلیل داده و کار با جداول، اکسل و فایل‌های CSV",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pandas"
+    },
+    {
+      "id": "py_polars",
+      "name": "Polars (Fast DataFrames)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "polars",
+      "approx_size_mb": 34.0,
+      "description": "جایگزین فوق‌سریع و چندهسته‌ای Pandas نوشته‌شده با Rust",
+      "requires": [
+        "python"
+      ],
+      "package_name": "polars"
+    },
+    {
+      "id": "py_scipy",
+      "name": "SciPy",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "scipy",
+      "approx_size_mb": 42.0,
+      "description": "الگوریتم‌های پیشرفته ریاضی، آمار، پردازش سیگنال و بهینه‌سازی",
+      "requires": [
+        "python"
+      ],
+      "package_name": "scipy"
+    },
+    {
+      "id": "py_matplotlib",
+      "name": "Matplotlib",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "matplotlib",
+      "approx_size_mb": 14.0,
+      "description": "رسم نمودارهای علمی، آماری و بصری‌سازی داده‌ها",
+      "requires": [
+        "python"
+      ],
+      "package_name": "matplotlib"
+    },
+    {
+      "id": "py_seaborn",
+      "name": "Seaborn",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "seaborn",
+      "approx_size_mb": 3.2,
+      "description": "رسم نمودارهای آماری زیبا و مدرن بر پایه Matplotlib",
+      "requires": [
+        "python"
+      ],
+      "package_name": "seaborn"
+    },
+    {
+      "id": "py_plotly",
+      "name": "Plotly (Interactive Charts)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "plotly",
+      "approx_size_mb": 18.0,
+      "description": "ساخت نمودارها و داشبوردهای تعاملی وب با پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "plotly"
+    },
+    {
+      "id": "py_openpyxl",
+      "name": "OpenPyXL (Excel)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "openpyxl",
+      "approx_size_mb": 1.8,
+      "description": "ساخت، ویرایش و استایل‌دهی فایل‌های اکسل (.xlsx)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "openpyxl"
+    },
+    {
+      "id": "py_sklearn",
+      "name": "Scikit-Learn",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "scikit-learn",
+      "approx_size_mb": 26.0,
+      "description": "الگوریتم‌های یادگیری ماشین (Machine Learning) کلاسیک",
+      "requires": [
+        "python"
+      ],
+      "package_name": "scikit-learn"
+    },
+    {
+      "id": "py_xgboost",
+      "name": "XGBoost",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "xgboost",
+      "approx_size_mb": 85.0,
+      "description": "الگوریتم قدرتمند Gradient Boosting برای داده‌های جدولی",
+      "requires": [
+        "python"
+      ],
+      "package_name": "xgboost"
+    },
+    {
+      "id": "py_lightgbm",
+      "name": "LightGBM",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "lightgbm",
+      "approx_size_mb": 12.0,
+      "description": "مدل یادگیری ماشین سریع و کم‌مصرف مایکروسافت",
+      "requires": [
+        "python"
+      ],
+      "package_name": "lightgbm"
+    },
+    {
+      "id": "py_torch",
+      "name": "PyTorch",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "torch",
+      "approx_size_mb": 260.0,
+      "description": "فریمورک محبوب یادگیری عمیق و شبکه‌های عصبی هوش مصنوعی",
+      "requires": [
+        "python"
+      ],
+      "package_name": "torch"
+    },
+    {
+      "id": "py_tensorflow",
+      "name": "TensorFlow",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "tensorflow",
+      "approx_size_mb": 380.0,
+      "description": "پلتفرم جامع یادگیری عمیق و هوش مصنوعی گوگل",
+      "requires": [
+        "python"
+      ],
+      "package_name": "tensorflow"
+    },
+    {
+      "id": "py_transformers",
+      "name": "HuggingFace Transformers",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "transformers",
+      "approx_size_mb": 22.0,
+      "description": "اجرا و فاین‌تیون هزاران مدل زبانی و هوش مصنوعی متن‌باز",
+      "requires": [
+        "python"
+      ],
+      "package_name": "transformers"
+    },
+    {
+      "id": "py_langchain",
+      "name": "LangChain",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "langchain",
+      "approx_size_mb": 15.0,
+      "description": "ساخت ایجنت‌های هوش مصنوعی، چت‌بات و سیستم‌های RAG",
+      "requires": [
+        "python"
+      ],
+      "package_name": "langchain"
+    },
+    {
+      "id": "py_openai",
+      "name": "OpenAI Python SDK",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "openai",
+      "approx_size_mb": 3.5,
+      "description": "اتصال رسمی به مدل‌های GPT و APIهای سازگار با OpenAI",
+      "requires": [
+        "python"
+      ],
+      "package_name": "openai"
+    },
+    {
+      "id": "py_genai",
+      "name": "Google GenAI (Gemini SDK)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "google-genai",
+      "approx_size_mb": 4.0,
+      "description": "کیت رسمی گوگل برای کار با مدل‌های هوش مصنوعی Gemini",
+      "requires": [
+        "python"
+      ],
+      "package_name": "google-genai"
+    },
+    {
+      "id": "py_ollama",
+      "name": "Ollama Python",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "ollama",
+      "approx_size_mb": 1.2,
+      "description": "اجرا و اتصال به مدل‌های هوش مصنوعی آفلاین و محلی (Local LLM)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "ollama"
+    },
+    {
+      "id": "py_opencv",
+      "name": "OpenCV (cv2)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "opencv-python",
+      "approx_size_mb": 62.0,
+      "description": "پردازش تصویر، وب‌کم و بینایی ماشین در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "opencv-python"
+    },
+    {
+      "id": "py_mediapipe",
+      "name": "MediaPipe",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "mediapipe",
+      "approx_size_mb": 54.0,
+      "description": "تشخیص چهره، دست و حرکات بدن به‌صورت زنده از گوگل",
+      "requires": [
+        "python"
+      ],
+      "package_name": "mediapipe"
+    },
+    {
+      "id": "py_ultralytics",
+      "name": "Ultralytics (YOLO)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "ultralytics",
+      "approx_size_mb": 25.0,
+      "description": "تشخیص اشیا و پلاک‌خوانی زنده با مدل‌های YOLO",
+      "requires": [
+        "python"
+      ],
+      "package_name": "ultralytics"
+    },
+    {
+      "id": "py_pillow",
+      "name": "Pillow (PIL)",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pillow",
+      "approx_size_mb": 4.5,
+      "description": "ساخت، تغییر سایز، فیلتر و ویرایش تصاویر در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pillow"
+    },
+    {
+      "id": "py_easyocr",
+      "name": "EasyOCR",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "easyocr",
+      "approx_size_mb": 28.0,
+      "description": "استخراج متن فارسی و انگلیسی از تصاویر با هوش مصنوعی",
+      "requires": [
+        "python"
+      ],
+      "package_name": "easyocr"
+    },
+    {
+      "id": "py_jupyter",
+      "name": "JupyterLab",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "jupyterlab",
+      "approx_size_mb": 35.0,
+      "description": "محیط نوت‌بوک تعاملی استاندارد برای تحلیل داده و AI",
+      "requires": [
+        "python"
+      ],
+      "package_name": "jupyterlab"
+    },
+    {
+      "id": "py_streamlit",
+      "name": "Streamlit",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "streamlit",
+      "approx_size_mb": 22.0,
+      "description": "تبدیل سریع اسکریپت‌های پایتون به وب‌اپ و داشبورد AI",
+      "requires": [
+        "python"
+      ],
+      "package_name": "streamlit"
+    },
+    {
+      "id": "py_gradio",
+      "name": "Gradio",
+      "category": "Python AI & Data",
+      "category_fa": "پایتون: هوش مصنوعی، داده و بینایی ماشین",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "gradio",
+      "approx_size_mb": 32.0,
+      "description": "ساخت سریع رابط کاربری وب برای مدل‌های هوش مصنوعی",
+      "requires": [
+        "python"
+      ],
+      "package_name": "gradio"
+    },
+    {
+      "id": "py_customtkinter",
+      "name": "CustomTkinter",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "customtkinter",
+      "approx_size_mb": 2.2,
+      "description": "ساخت برنامه‌های دسکتاپ مدرن و زیبا با تم تیره در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "customtkinter"
+    },
+    {
+      "id": "py_pyqt6",
+      "name": "PyQt6",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pyqt6",
+      "approx_size_mb": 68.0,
+      "description": "فریمورک حرفه‌ای ساخت نرم‌افزارهای دسکتاپ ویندوز با پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pyqt6"
+    },
+    {
+      "id": "py_pyside6",
+      "name": "PySide6 (Qt for Python)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pyside6",
+      "approx_size_mb": 145.0,
+      "description": "کتابخانه رسمی Qt برای ساخت اپ‌های دسکتاپ تجاری",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pyside6"
+    },
+    {
+      "id": "py_flet",
+      "name": "Flet (Flutter for Python)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "flet",
+      "approx_size_mb": 45.0,
+      "description": "ساخت اپ دسکتاپ، وب و موبایل با گرافیک Flutter و کد پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "flet"
+    },
+    {
+      "id": "py_pygame",
+      "name": "Pygame",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pygame",
+      "approx_size_mb": 14.0,
+      "description": "ساخت بازی‌های دوبعدی و شبیه‌سازهای گرافیکی با پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pygame"
+    },
+    {
+      "id": "py_bs4",
+      "name": "BeautifulSoup4",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "beautifulsoup4",
+      "approx_size_mb": 0.8,
+      "description": "استخراج داده و تحلیل کدهای HTML (Web Scraping)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "beautifulsoup4"
+    },
+    {
+      "id": "py_lxml",
+      "name": "lxml (Fast XML/HTML)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "lxml",
+      "approx_size_mb": 4.2,
+      "description": "موتور فوق‌سریع پردازش HTML و XML برای اسکرپینگ",
+      "requires": [
+        "python"
+      ],
+      "package_name": "lxml"
+    },
+    {
+      "id": "py_scrapy",
+      "name": "Scrapy",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "scrapy",
+      "approx_size_mb": 12.0,
+      "description": "فریمورک حرفه‌ای خزش و جمع‌آوری داده در مقیاس بزرگ",
+      "requires": [
+        "python"
+      ],
+      "package_name": "scrapy"
+    },
+    {
+      "id": "py_selenium",
+      "name": "Selenium",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "selenium",
+      "approx_size_mb": 11.0,
+      "description": "اتوماسیون مرورگر و تست خودکار وب‌سایت‌ها",
+      "requires": [
+        "python"
+      ],
+      "package_name": "selenium"
+    },
+    {
+      "id": "py_playwright",
+      "name": "Playwright (Python)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "playwright",
+      "approx_size_mb": 36.0,
+      "description": "نسل جدید اتوماسیون سریع مرورگر (کروم، فایرفاکس، وب‌کیت)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "playwright"
+    },
+    {
+      "id": "py_pyautogui",
+      "name": "PyAutoGUI",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pyautogui",
+      "approx_size_mb": 2.5,
+      "description": "کنترل خودکار موس، کیبورد و اسکرین‌شات روی ویندوز",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pyautogui"
+    },
+    {
+      "id": "py_pynput",
+      "name": "pynput (Hotkeys/Input)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pynput",
+      "approx_size_mb": 0.9,
+      "description": "شنود کلیدهای کیبورد و ساخت میانبرهای سیستمی (Hotkey)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pynput"
+    },
+    {
+      "id": "py_psutil",
+      "name": "psutil (System Monitor)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "psutil",
+      "approx_size_mb": 0.8,
+      "description": "مانیتورینگ لحظه‌ای CPU، رم، باتری و پروسس‌های ویندوز",
+      "requires": [
+        "python"
+      ],
+      "package_name": "psutil"
+    },
+    {
+      "id": "py_watchdog",
+      "name": "Watchdog",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "watchdog",
+      "approx_size_mb": 0.7,
+      "description": "رصد خودکار تغییرات فایل‌ها و پوشه‌ها در لحظه",
+      "requires": [
+        "python"
+      ],
+      "package_name": "watchdog"
+    },
+    {
+      "id": "py_schedule",
+      "name": "Schedule",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "schedule",
+      "approx_size_mb": 0.3,
+      "description": "اجرای زمان‌بندی‌شده کارها و اسکریپت‌ها در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "schedule"
+    },
+    {
+      "id": "py_rich",
+      "name": "Rich (Beautiful CLI)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "rich",
+      "approx_size_mb": 1.6,
+      "description": "ساخت جداول، نوار پیشرفت و خروجی‌های فوق‌العاده زیبا در ترمینال",
+      "requires": [
+        "python"
+      ],
+      "package_name": "rich"
+    },
+    {
+      "id": "py_typer",
+      "name": "Typer (CLI Apps)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "typer",
+      "approx_size_mb": 1.2,
+      "description": "ساخت سریع ابزارهای حرفه‌ای خط فرمان (CLI)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "typer"
+    },
+    {
+      "id": "py_loguru",
+      "name": "Loguru (Easy Logging)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "loguru",
+      "approx_size_mb": 0.6,
+      "description": "ثبت لاگ‌های رنگی، تمیز و حرفه‌ای بدون تنظیمات پیچیده",
+      "requires": [
+        "python"
+      ],
+      "package_name": "loguru"
+    },
+    {
+      "id": "py_tqdm",
+      "name": "tqdm (Progress Bars)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "tqdm",
+      "approx_size_mb": 0.4,
+      "description": "افزودن فوری نوار پیشرفت به هر حلقه در پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "tqdm"
+    },
+    {
+      "id": "py_pyinstaller",
+      "name": "PyInstaller",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pyinstaller",
+      "approx_size_mb": 18.0,
+      "description": "تبدیل پروژه‌های پایتون به فایل اجرایی مستقل (exe)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pyinstaller"
+    },
+    {
+      "id": "py_nuitka",
+      "name": "Nuitka Compiler",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "nuitka",
+      "approx_size_mb": 12.0,
+      "description": "کامپایل کد پایتون به C و فایل اجرایی بسیار سریع و امن",
+      "requires": [
+        "python"
+      ],
+      "package_name": "nuitka"
+    },
+    {
+      "id": "py_pytest",
+      "name": "Pytest",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "pytest",
+      "approx_size_mb": 2.5,
+      "description": "فریمورک تست‌نویسی خودکار و حرفه‌ای پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "pytest"
+    },
+    {
+      "id": "py_ruff",
+      "name": "Ruff Linter & Formatter",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "ruff",
+      "approx_size_mb": 14.0,
+      "description": "لینتر و مرتب‌کننده فوق‌سریع کدهای پایتون (نوشته‌شده با Rust)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "ruff"
+    },
+    {
+      "id": "py_black",
+      "name": "Black Code Formatter",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "black",
+      "approx_size_mb": 2.8,
+      "description": "مرتب‌سازی استاندارد و یکدست کدهای پایتون",
+      "requires": [
+        "python"
+      ],
+      "package_name": "black"
+    },
+    {
+      "id": "py_faker",
+      "name": "Faker (Mock Data)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "install_method": "pip",
+      "install_target": "faker",
+      "approx_size_mb": 3.5,
+      "description": "تولید داده‌های تستی واقعی (نام، ایمیل، آدرس فارسی/انگلیسی)",
+      "requires": [
+        "python"
+      ],
+      "package_name": "faker"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel Installer",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "composer",
+      "install_target": "laravel/installer",
+      "approx_size_mb": 8.0,
+      "description": "نصب‌کننده رسمی فریمورک محبوب لاراول (PHP)",
+      "requires": [
+        "php",
+        "composer"
+      ],
+      "command": "laravel",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "phpunit",
+      "name": "PHPUnit",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "composer",
+      "install_target": "phpunit/phpunit",
+      "approx_size_mb": 6.5,
+      "description": "فریمورک استاندارد تست‌نویسی خودکار برای PHP",
+      "requires": [
+        "php",
+        "composer"
+      ],
+      "command": "phpunit",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "phpstan",
+      "name": "PHPStan (Static Analysis)",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "composer",
+      "install_target": "phpstan/phpstan",
+      "approx_size_mb": 9.0,
+      "description": "پیدا کردن باگ‌های کد PHP قبل از اجرا روی سرور",
+      "requires": [
+        "php",
+        "composer"
+      ],
+      "command": "phpstan",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter SDK",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Google.Flutter",
+      "approx_size_mb": 850.0,
+      "description": "فریمورک کراس‌پلتفرم گوگل برای اندروید، iOS، وب و ویندوز",
+      "requires": [],
+      "command": "flutter",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "gradle",
+      "name": "Gradle Build Tool",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Gradle.Gradle",
+      "approx_size_mb": 130.0,
+      "description": "ابزار بیلد مدرن برای پروژه‌های جاوا، کاتلین و اندروید",
+      "requires": [
+        "java"
+      ],
+      "command": "gradle",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "maven",
+      "name": "Apache Maven",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Apache.Maven",
+      "approx_size_mb": 11.0,
+      "description": "مدیریت وابستگی و بیلد پروژه‌های سازمانی جاوا و Spring",
+      "requires": [
+        "java"
+      ],
+      "command": "mvn",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd_or_path",
+      "install_method": "winget",
+      "install_target": "GodotEngine.GodotEngine",
+      "approx_size_mb": 68.0,
+      "description": "موتور بازی‌سازی متن‌باز، سبک و فوق‌العاده قدرتمند ۲D/3D",
+      "requires": [],
+      "command": "godot",
+      "args": [
+        "--version"
+      ],
+      "fallback_paths": [
+        "%LOCALAPPDATA%\\Microsoft\\WinGet\\Links\\godot.exe"
+      ]
+    },
+    {
+      "id": "ollama_app",
+      "name": "Ollama (Local AI Engine)",
+      "category": "Other Frameworks",
+      "category_fa": "فریمورک‌های PHP، موبایل و جاوا",
+      "check_type": "cmd",
+      "install_method": "winget",
+      "install_target": "Ollama.Ollama",
+      "approx_size_mb": 720.0,
+      "description": "اجرای مدل‌های هوش مصنوعی (Llama, Qwen, DeepSeek) روی سیستم شخصی",
+      "requires": [],
+      "command": "ollama",
+      "args": [
+        "--version"
+      ]
+    },
+    {
+      "id": "ext_python",
+      "name": "VS Code: Python",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ms-python.python",
+      "approx_size_mb": 18.0,
+      "description": "پشتیبانی رسمی اجرا، دیباگ و محیط مجازی پایتون در VS Code",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ms-python.python"
+    },
+    {
+      "id": "ext_pylance",
+      "name": "VS Code: Pylance",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ms-python.vscode-pylance",
+      "approx_size_mb": 24.0,
+      "description": "تکمیل خودکار هوشمند و بررسی خطای سریع برای پایتون",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ms-python.vscode-pylance"
+    },
+    {
+      "id": "ext_ruff",
+      "name": "VS Code: Ruff",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "charliermarsh.ruff",
+      "approx_size_mb": 14.0,
+      "description": "لینتینگ و فرمت آنی کدهای پایتون داخل VS Code",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "charliermarsh.ruff"
+    },
+    {
+      "id": "ext_jupyter",
+      "name": "VS Code: Jupyter",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ms-toolsai.jupyter",
+      "approx_size_mb": 16.0,
+      "description": "اجرای نوت‌بوک‌های Jupyter برای علم داده و هوش مصنوعی",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ms-toolsai.jupyter"
+    },
+    {
+      "id": "ext_eslint",
+      "name": "VS Code: ESLint",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "dbaeumer.vscode-eslint",
+      "approx_size_mb": 4.5,
+      "description": "نمایش زنده خطاهای استاندارد کدنویسی JS و TS",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "dbaeumer.vscode-eslint"
+    },
+    {
+      "id": "ext_prettier",
+      "name": "VS Code: Prettier",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "esbenp.prettier-vscode",
+      "approx_size_mb": 12.0,
+      "description": "مرتب‌سازی خودکار کد هنگام ذخیره فایل",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "esbenp.prettier-vscode"
+    },
+    {
+      "id": "ext_tailwind",
+      "name": "VS Code: Tailwind CSS",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "bradlc.vscode-tailwindcss",
+      "approx_size_mb": 8.5,
+      "description": "پیشنهاد خودکار کلاس‌ها و پیش‌نمایش رنگ‌های Tailwind",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "bradlc.vscode-tailwindcss"
+    },
+    {
+      "id": "ext_gitlens",
+      "name": "VS Code: GitLens",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "eamodio.gitlens",
+      "approx_size_mb": 16.0,
+      "description": "نمایش تاریخچه خطوط کد، کامیت‌ها و مدیریت پیشرفته گیت",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "eamodio.gitlens"
+    },
+    {
+      "id": "ext_gitgraph",
+      "name": "VS Code: Git Graph",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "mhutchie.git-graph",
+      "approx_size_mb": 3.0,
+      "description": "نمایش گرافیکی و درختی شاخه‌ها و کامیت‌های گیت",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "mhutchie.git-graph"
+    },
+    {
+      "id": "ext_liveserver",
+      "name": "VS Code: Live Server",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ritwickdey.liveserver",
+      "approx_size_mb": 4.0,
+      "description": "اجرای زنده صفحات HTML/CSS/JS با رفرش خودکار مرورگر",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ritwickdey.liveserver"
+    },
+    {
+      "id": "ext_docker",
+      "name": "VS Code: Docker",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ms-azuretools.vscode-docker",
+      "approx_size_mb": 10.0,
+      "description": "مدیریت کانتینرها و ویرایش آسان Dockerfile",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ms-azuretools.vscode-docker"
+    },
+    {
+      "id": "ext_php",
+      "name": "VS Code: PHP Intelephense",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "bmewburn.vscode-intelephense-client",
+      "approx_size_mb": 9.0,
+      "description": "تکمیل هوشمند، خطایابی و ناوبری حرفه‌ای کدهای PHP",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "bmewburn.vscode-intelephense-client"
+    },
+    {
+      "id": "ext_csharp",
+      "name": "VS Code: C# Dev Kit",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "ms-dotnettools.csdevkit",
+      "approx_size_mb": 32.0,
+      "description": "توسعه کامل پروژه‌های C# و .NET داخل VS Code",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "ms-dotnettools.csdevkit"
+    },
+    {
+      "id": "ext_flutter",
+      "name": "VS Code: Flutter",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "dart-code.flutter",
+      "approx_size_mb": 5.0,
+      "description": "پشتیبانی کامل توسعه و دیباگ اپلیکیشن‌های Flutter",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "dart-code.flutter"
+    },
+    {
+      "id": "ext_errorlens",
+      "name": "VS Code: Error Lens",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "usernamehw.errorlens",
+      "approx_size_mb": 2.0,
+      "description": "نمایش مستقیم متن خطاها کنار همان خط کد بدون نیاز به هاور",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "usernamehw.errorlens"
+    },
+    {
+      "id": "ext_thunder",
+      "name": "VS Code: Thunder Client",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "rangav.vscode-thunder-client",
+      "approx_size_mb": 6.5,
+      "description": "تست سبک و سریع APIها (مشابه Postman) مستقیم داخل VS Code",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "rangav.vscode-thunder-client"
+    },
+    {
+      "id": "ext_icons",
+      "name": "VS Code: Material Icon Theme",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "pkief.material-icon-theme",
+      "approx_size_mb": 3.5,
+      "description": "آیکون‌های مدرن و زیبا برای تمام فایل‌ها و پوشه‌های پروژه",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "pkief.material-icon-theme"
+    },
+    {
+      "id": "ext_todotree",
+      "name": "VS Code: Todo Tree",
+      "category": "VS Code Extensions",
+      "category_fa": "افزونه‌های VS Code",
+      "check_type": "vscode_ext",
+      "install_method": "vscode_ext",
+      "install_target": "gruntfuggly.todo-tree",
+      "approx_size_mb": 2.5,
+      "description": "جمع‌آوری و مدیریت تمام یادداشت‌های TODO و FIXME در پروژه",
+      "requires": [
+        "vscode"
+      ],
+      "package_name": "gruntfuggly.todo-tree"
+    },
+    {
+      "id": "py_pypdf",
+      "name": "pypdf (PDF Toolkit)",
+      "category": "Python GUI & Auto",
+      "category_fa": "پایتون: دسکتاپ، اسکرپینگ و اتوماسیون",
+      "check_type": "pip",
+      "package_name": "pypdf",
+      "install_method": "pip",
+      "install_target": "pypdf",
+      "approx_size_mb": 0.9,
+      "description": "خواندن، ادغام، برش و استخراج متن از فایل‌های PDF در پایتون",
+      "requires": [
+        "python"
+      ]
+    }
+  ]
+}

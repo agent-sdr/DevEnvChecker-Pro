@@ -1,0 +1,23 @@
+# Runtime logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Generated reports & portable scripts
+DevCheck_Report.html
+My_DevSetup_Portable.ps1
+*report*.html
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Archives & temporary files
+*.rar
+*.zip
+*.7z
+*.tmp
+*.bak
