@@ -6,9 +6,9 @@
 
 *Scan, verify, install, update, and export 200+ developer tools, languages, frameworks, libraries, and VS Code extensions — zero external dependencies required.*
 
-[![Version](https://img.shields.io/badge/version-4.0.0-blue.svg)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE.svg?logo=powershell)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro)
+[![Version](https://img.shields.io/badge/version-4.0.0-blue.svg)](https://github.com/agent-sdr/DevEnvChecker-Pro/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://github.com/agent-sdr/DevEnvChecker-Pro)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE.svg?logo=powershell)](https://github.com/agent-sdr/DevEnvChecker-Pro)
 [![Tools](https://img.shields.io/badge/tools-200%2B-10B981.svg)](#supported-categories-200-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
@@ -53,7 +53,7 @@ It runs out of the box on stock Windows 10/11 (**PowerShell 5.1 & PowerShell 7+*
 ## Quick Start
 
 ### Option 1: Download Release (Recommended)
-1. Download the latest `.zip` archive from the [Releases](https://github.com/gem98sdr-spec/DevEnvChecker-Pro/releases) page.
+1. Download the latest `.zip` archive from the [Releases](https://github.com/agent-sdr/DevEnvChecker-Pro/releases) page.
 2. **Extract the entire archive** to a normal folder (do **not** run `.bat` files directly from inside the zip preview).
 3. Double-click your preferred launcher:
 
@@ -65,7 +65,7 @@ It runs out of the box on stock Windows 10/11 (**PowerShell 5.1 & PowerShell 7+*
 
 ### Option 2: Clone via Git
 ```bash
-git clone https://github.com/gem98sdr-spec/DevEnvChecker-Pro.git
+git clone https://github.com/agent-sdr/DevEnvChecker-Pro.git
 cd DevEnvChecker-Pro
 .\Run_PowerShell_Studio.bat
 ```

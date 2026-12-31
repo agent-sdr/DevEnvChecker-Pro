@@ -8,9 +8,9 @@
 
 *اسکن، بررسی، نصب، آپدیت و خروجی‌گیری از ۲۰۰ ابزار، زبان، فریمورک، کتابخانه و افزونه VS Code — بدون نیاز به نصب هیچ پیش‌نیاز اضافه*
 
-[![Version](https://img.shields.io/badge/version-4.0.0-blue.svg)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE.svg?logo=powershell)](https://github.com/gem98sdr-spec/DevEnvChecker-Pro)
+[![Version](https://img.shields.io/badge/version-4.0.0-blue.svg)](https://github.com/agent-sdr/DevEnvChecker-Pro/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://github.com/agent-sdr/DevEnvChecker-Pro)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE.svg?logo=powershell)](https://github.com/agent-sdr/DevEnvChecker-Pro)
 [![Tools](https://img.shields.io/badge/tools-200%2B-10B981.svg)](#دسته‌بندی‌های-پشتیبانی‌شده-۲۰۰-ابزار)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
@@ -44,7 +44,7 @@
 
 ## نحوه نصب و اجرا
 
-۱. آخرین نسخه را از بخش [Releases](https://github.com/gem98sdr-spec/DevEnvChecker-Pro/releases) دانلود کنید (یا ریپازیتوری را با `git clone` بگیرید).  
+۱. آخرین نسخه را از بخش [Releases](https://github.com/agent-sdr/DevEnvChecker-Pro/releases) دانلود کنید (یا ریپازیتوری را با `git clone` بگیرید).  
 ۲. فایل فشرده ZIP را به‌صورت کامل **Extract** کنید *(فایل‌ها را مستقیماً از داخل محیط زیپ اجرا نکنید!)*.  
 ۳. بسته به نیازتان روی یکی از فایل‌های زیر دابل‌کلیک کنید:
 
